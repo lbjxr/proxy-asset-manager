@@ -1,0 +1,25 @@
+[
+  {
+    "type": "domain",
+    "domain": "example.com",
+    "port": 443,
+    "owner": "self",
+    "notes": "authorized test domain"
+  },
+  {
+    "type": "ip",
+    "ip": "93.184.216.34",
+    "port": 443,
+    "sni": "example.com",
+    "owner": "self",
+    "notes": "authorized edge ip"
+  },
+  {
+    "type": "proxy_endpoint",
+    "proxy_endpoint": "127.0.0.1:65535",
+    "owner": "self",
+    "notes": "local closed port for failure-path demo",
+    "default_target_host": "example.com",
+    "default_target_port": 443
+  }
+]

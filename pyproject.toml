@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "proxy-asset-manager"
+version = "0.22.0"
+description = "Self-owned/authorized proxy entry asset manager (domain/IP/cert/asn)"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+  {name = "Local Operator"}
+]
+dependencies = []
+
+[project.optional-dependencies]
+mmdb = ["maxminddb>=2.6.0"]
+
+[project.scripts]
+pam = "proxy_asset_manager.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["proxy_asset_manager*"]

@@ -1,0 +1,46 @@
+{
+  "name": "authorized-http-json-api-paged",
+  "policy": {
+    "authorized_only": true,
+    "passive_collection_only": true,
+    "note": "仅示例：请替换为你的自有/授权资产 API"
+  },
+  "adapter": {
+    "type": "http_json",
+    "records_path": "data.items",
+    "request": {
+      "method": "GET",
+      "url": "https://asset-api.example.internal/v1/assets",
+      "timeout_seconds": 10,
+      "headers": {
+        "Accept": "application/json",
+        "X-Source": "pam-importer"
+      },
+      "auth": {
+        "type": "bearer",
+        "token_env": "PAM_IMPORT_BEARER_TOKEN"
+      }
+    }
+  },
+  "pagination": {
+    "enabled": true,
+    "mode": "page_size",
+    "start_page": 1,
+    "page_param": "page",
+    "size_param": "size",
+    "page_size": 100,
+    "has_more_path": "data.has_more",
+    "max_pages": 20
+  },
+  "mapping": {
+    "type_path": "asset_type",
+    "domain_path": "hostname",
+    "ip_path": "address",
+    "proxy_endpoint_path": "endpoint",
+    "sni_path": "sni",
+    "default_target_host_path": "target_host",
+    "default_target_port_path": "target_port",
+    "owner": "self",
+    "notes": "imported-from-http-api-paged"
+  }
+}

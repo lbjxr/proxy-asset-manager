@@ -1,0 +1,35 @@
+{
+  "next_page_url": {
+    "page_size": 2,
+    "items": [
+      {"asset_type": "domain", "value": "next-01.example.internal", "notes": "fixture-next-1"},
+      {"asset_type": "ip", "value": "198.51.100.11", "sni": "next-01.example.internal", "notes": "fixture-next-2"},
+      {"asset_type": "domain", "value": "next-03.example.internal", "notes": "fixture-next-3"},
+      {
+        "asset_type": "proxy_endpoint",
+        "value": "127.0.0.1:18081",
+        "target_host": "next-01.example.internal",
+        "target_port": 443,
+        "notes": "fixture-next-4"
+      },
+      {"asset_type": "ip", "value": "198.51.100.14", "sni": "next-03.example.internal", "notes": "fixture-next-5"}
+    ]
+  },
+  "page_size": {
+    "default_size": 2,
+    "items": [
+      {"asset_type": "domain", "value": "page-01.example.internal", "notes": "fixture-page-1"},
+      {"asset_type": "ip", "value": "203.0.113.21", "sni": "page-01.example.internal", "notes": "fixture-page-2"},
+      {"asset_type": "domain", "value": "page-03.example.internal", "notes": "fixture-page-3"},
+      {
+        "asset_type": "proxy_endpoint",
+        "value": "127.0.0.1:18082",
+        "target_host": "page-03.example.internal",
+        "target_port": 443,
+        "notes": "fixture-page-4"
+      },
+      {"asset_type": "ip", "value": "203.0.113.25", "sni": "page-03.example.internal", "notes": "fixture-page-5"},
+      {"asset_type": "domain", "value": "page-06.example.internal", "notes": "fixture-page-6"}
+    ]
+  }
+}

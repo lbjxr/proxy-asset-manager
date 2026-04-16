@@ -1,0 +1,4 @@
+type,domain,ip,proxy_endpoint,port,sni,owner,notes,default_target_host,default_target_port
+"domain",example.org,,,443,,self,"csv demo domain",,
+"ip",,93.184.216.34,,443,example.com,self,"csv demo ip",,
+"proxy_endpoint",,,127.0.0.1:65535,,,self,"csv demo proxy",example.com,443

@@ -1,0 +1,77 @@
+{
+  "exclude_localhost": true,
+  "exclude_private_suffixes": true,
+  "private_suffixes": [
+    "localhost",
+    "local",
+    "localdomain",
+    "lan",
+    "internal",
+    "intranet",
+    "home.arpa",
+    "test",
+    "invalid",
+    "example"
+  ],
+  "exclude_default_page_noise": true,
+  "default_page_noise_patterns": [
+    "nginx",
+    "apache",
+    "openresty",
+    "iis",
+    "tomcat",
+    "traefik",
+    "cloudflare",
+    "caddy",
+    "default",
+    "welcome"
+  ],
+  "whitelist": {
+    "domains": [
+      "edge.mycorp.com"
+    ],
+    "suffixes": [
+      "mycorp.com"
+    ],
+    "regex": [
+      ".*\\.trusted\\.mycorp\\.com$"
+    ]
+  },
+  "blacklist": {
+    "domains": [
+      "dev.null.local"
+    ],
+    "suffixes": [
+      "internal.mycorp.com"
+    ],
+    "regex": [
+      "^test-.*\\.mycorp\\.com$"
+    ]
+  },
+  "prefer": {
+    "root_domains": [
+      "mycorp.com"
+    ],
+    "patterns": [
+      "^(api|cdn|edge)\\."
+    ],
+    "bonus": 0.15
+  },
+  "weights": {
+    "whitelist_bonus": 0.08,
+    "preferred_domain_bonus": 0.15,
+    "source_kind_adjustments": {
+      "ptr": 0.08,
+      "ptr_alias": 0.05,
+      "tls_san": 0.06,
+      "tls_cn": 0.03,
+      "sni_observed": 0.02,
+      "http_title_fingerprint": -0.1,
+      "http_server_header": -0.12,
+      "http_header_location": -0.08,
+      "http_header_via": -0.08,
+      "http_header_x-powered-by": -0.08
+    }
+  },
+  "whitelist_override_blacklist": true
+}

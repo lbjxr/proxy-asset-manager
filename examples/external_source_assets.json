@@ -1,0 +1,30 @@
+{
+  "meta": {
+    "system": "authorized-cmdb",
+    "note": "仅示例：自有/授权资产"
+  },
+  "data": {
+    "items": [
+      {
+        "asset_type": "domain",
+        "hostname": "example.com",
+        "owner": "self",
+        "note": "ingress domain"
+      },
+      {
+        "asset_type": "ip",
+        "address": "93.184.216.34",
+        "sni": "example.com",
+        "note": "edge ip"
+      },
+      {
+        "asset_type": "proxy_endpoint",
+        "endpoint": "127.0.0.1:8080",
+        "target_host": "example.com",
+        "target_port": 443,
+        "owner": "self",
+        "note": "trusted proxy"
+      }
+    ]
+  }
+}

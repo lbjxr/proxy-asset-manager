@@ -1,0 +1,28 @@
+{
+  "name": "authorized-http-json-api-header-auth",
+  "policy": {
+    "authorized_only": true,
+    "passive_collection_only": true
+  },
+  "adapter": {
+    "type": "http_json",
+    "records_path": "items[*]",
+    "request": {
+      "method": "GET",
+      "url": "https://asset-api.example.internal/v1/proxy-assets",
+      "auth": {
+        "type": "header",
+        "name": "X-API-Key",
+        "value_env": "PAM_IMPORT_API_KEY"
+      }
+    }
+  },
+  "mapping": {
+    "type_path": "type",
+    "domain_path": "domain",
+    "ip_path": "ip",
+    "proxy_endpoint_path": "proxy_endpoint",
+    "owner_path": "owner",
+    "notes_path": "notes"
+  }
+}

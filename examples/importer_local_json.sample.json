@@ -1,0 +1,24 @@
+{
+  "name": "local-authorized-json",
+  "policy": {
+    "authorized_only": true,
+    "passive_collection_only": true,
+    "note": "仅用于自有/授权资产治理"
+  },
+  "adapter": {
+    "type": "local_json",
+    "path": "./examples/external_source_assets.json",
+    "records_path": "data.items"
+  },
+  "mapping": {
+    "type_path": "asset_type",
+    "domain_path": "hostname",
+    "ip_path": "address",
+    "proxy_endpoint_path": "endpoint",
+    "sni_path": "sni",
+    "default_target_host_path": "target_host",
+    "default_target_port_path": "target_port",
+    "owner_path": "owner",
+    "notes_path": "note"
+  }
+}

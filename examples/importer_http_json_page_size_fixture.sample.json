@@ -1,0 +1,40 @@
+{
+  "name": "pagination-fixture-page-size",
+  "policy": {
+    "authorized_only": true,
+    "passive_collection_only": true,
+    "note": "本地分页回归测试：page+size"
+  },
+  "adapter": {
+    "type": "http_json",
+    "records_path": "data.items",
+    "request": {
+      "method": "GET",
+      "url": "http://127.0.0.1:18080/fixtures/page-size",
+      "timeout_seconds": 5,
+      "headers": {
+        "Accept": "application/json",
+        "X-Source": "pam-pagination-fixture"
+      }
+    }
+  },
+  "pagination": {
+    "enabled": true,
+    "mode": "page_size",
+    "start_page": 1,
+    "page_param": "page",
+    "size_param": "size",
+    "page_size": 2,
+    "has_more_path": "pagination.has_more",
+    "max_pages": 20
+  },
+  "mapping": {
+    "type_path": "asset_type",
+    "value_path": "value",
+    "sni_path": "sni",
+    "default_target_host_path": "target_host",
+    "default_target_port_path": "target_port",
+    "owner": "self",
+    "notes": "fixture-page-size"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "ips": {
+    "74.48.0.18": [
+      {
+        "domain": "rn.example.com",
+        "reason": "历史证书透明度线索（人工整理导入）",
+        "confidence": 0.84,
+        "evidence": {
+          "hint_type": "ct_note",
+          "note": "from archived cert observation"
+        }
+      },
+      {
+        "domain": "edge.rn.example.com",
+        "reason": "被动日志片段归档",
+        "confidence": 0.76,
+        "evidence": {
+          "hint_type": "ops_log",
+          "ticket": "OPS-2026-0416"
+        }
+      }
+    ],
+    "93.184.216.34": [
+      {
+        "domain": "example.com",
+        "reason": "样例资产映射",
+        "confidence": 0.9
+      }
+    ]
+  }
+}

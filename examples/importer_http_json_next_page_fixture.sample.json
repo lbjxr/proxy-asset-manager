@@ -1,0 +1,36 @@
+{
+  "name": "pagination-fixture-next-page",
+  "policy": {
+    "authorized_only": true,
+    "passive_collection_only": true,
+    "note": "本地分页回归测试：next_page_url"
+  },
+  "adapter": {
+    "type": "http_json",
+    "records_path": "data.items",
+    "request": {
+      "method": "GET",
+      "url": "http://127.0.0.1:18080/fixtures/next",
+      "timeout_seconds": 5,
+      "headers": {
+        "Accept": "application/json",
+        "X-Source": "pam-pagination-fixture"
+      }
+    }
+  },
+  "pagination": {
+    "enabled": true,
+    "mode": "next_page_url",
+    "next_path": "paging.next_page_url",
+    "max_pages": 20
+  },
+  "mapping": {
+    "type_path": "asset_type",
+    "value_path": "value",
+    "sni_path": "sni",
+    "default_target_host_path": "target_host",
+    "default_target_port_path": "target_port",
+    "owner": "self",
+    "notes": "fixture-next-page"
+  }
+}
