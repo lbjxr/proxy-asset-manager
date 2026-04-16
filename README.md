@@ -98,6 +98,7 @@ proxy-asset-manager/
 │   ├── importer_http_json_next_page_fixture.sample.json
 │   └── importer_http_json_page_size_fixture.sample.json
 ├── scripts/
+│   ├── deploy_local.sh
 │   └── run_pagination_regression.sh
 └── proxy_asset_manager/
     ├── __init__.py
@@ -113,6 +114,11 @@ proxy-asset-manager/
     ├── asn.py
     └── services.py
 ```
+
+## 部署
+
+- 快速部署说明见：`DEPLOY.md`
+- 一键部署脚本：`scripts/deploy_local.sh`
 
 ## 安装与依赖
 
